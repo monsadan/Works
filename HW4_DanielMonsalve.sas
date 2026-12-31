@@ -35,7 +35,7 @@ of data will help to have a better fitting to a distribution";
 
 Data Intervals;
 set SimStatistics;
-t= (tinv(0.95,n-1))*(s/sqrt(n));
+t= (tinv(0.975,n-1))*(s/sqrt(n));
 lclt= Xbar - t;
 uclt= Xbar+ t;
 if mu >= lclt and mu<= uclt then do;
@@ -100,7 +100,7 @@ when we simulate the exponential function with a sample of 100, the predicted va
 
 Data InterExpo;
 set SimStatExpo;
-t= (tinv(0.95,n-1))*(s/sqrt(n));
+t= (tinv(0.975,n-1))*(s/sqrt(n));
 lclt= Xbar - t;
 uclt= Xbar+ t;
 if (1/lambda) >= lclt and (1/lambda)<= uclt then do;
